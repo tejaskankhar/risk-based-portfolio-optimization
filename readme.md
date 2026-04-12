@@ -49,19 +49,3 @@ The objective is to demonstrate how different risk perspectives lead to material
 	•	Riskfolio-Lib
 	•	Scikit-learn
 	•	Matplotlib & Seaborn
-
-⸻
-
- CFA Alignment
-This project aligns with:
-	•	CFA Level I & II: Quantitative Methods, Portfolio Management
-	•	Risk measurement beyond variance
-	•	Estimation risk and diversification
-
-⸻
-
- Future Extensions
-	•	CAPM / multifactor expected returns
-	•	Rolling window backtesting
-	•	Regime-based optimization
-	•	Comparison with naïve equal-weight portfolios
